@@ -3,7 +3,7 @@
 Change directory to your working directory
 
 ```
-cd /groups/misc/eei/marmic_2023`
+cd /groups/misc/eei/marmic_2023
 ```
 
 Look into the directory. There are 3 fasta files in there:
@@ -18,22 +18,23 @@ ls -l
 >
 > Lottalein2_Lottalein2_nocov.2.fasta
 
-There is also a .fa file in there. .fasta and .fa are both fasta files. Endings can be freely interchanged. You learned in the lecture this morning a little bit about common files formats in bioinformatics. .fa and .fasta can be AA or nucleotides. Here we work with nucleotide files (ATGC).
+There is also a .fa file in there. 
+.fasta and .fa are both fasta files. Endings can be freely interchanged. You learned in the lecture this morning a little bit about common files formats in bioinformatics. .fa and .fasta can be AA or nucleotides. Here we work with nucleotide files (ATGC).
 
-`random_sequence.fa`
+> random_sequence.fa
+>
 
-It is a short sequence, approximately 800bp long
+It is a short sequence, approximately 800bp long.
 
 ```
 less random_sequence.fa
 cat random_sequence.fa
 ```
 
-# We are going to blast the random sequence against a reference.
+We are going to blast the random sequence against a reference.
+Pick one of the three files that end with .fasta, they can be used as a first reference.
 
-# Pick one of the three files that end with .fasta. They can be used as a first reference.
-
-# To be used by the blast command, we need to index the references:
+To be used by the blast command, we need to index the references:
 
 makeblastdb -in P23star_CONCOCT_Bin_26-contigs.fasta -out P23star_random_sequence_search -dbtype nucl -title “P23star_contigs” -parse_seqids
 makeblastdb -in Mi3_METABAT_2-contigs.fasta -out Mi3_random_sequence_search -dbtype nucl -title “Mi3_contigs” -parse_seqids
