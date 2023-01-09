@@ -48,11 +48,11 @@ makeblastdb -in Lottalein2_Lottalein2_nocov.2.fasta -out Lottalein2_random_seque
 -parse_seqids: This flag indicates that the sequence IDs from the FASTA file should be included in the database so that they can be used in outputs as well as by other tools.    
 
 
-# Many new files were created:
+Many new files were created:
 
 ls -l
 
-# Now we will blast our mysterious random sequence against the newly created database:
+Now we will blast our mysterious random sequence against the newly created database:
 
 blastn -query random_sequence.fa -db P23star_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out P23star_random_sequence_blastn_top6.txt -num_threads 4
 blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out Mi3_random_sequence_blastn_top6.txt -num_threads 4
@@ -83,22 +83,32 @@ accatggatgagctggaagacctgctcatggagttcggcatcatggaagaggaagacgag
 agcatcgtcggccagaccgcggctgccgaagcctga
 
 
-# BLASTN 2.8.1+
-# Query: just_a_random_sequence
-# Database: P23star_random_sequence_search
-# Fields: query id, subject id, alignment length, subject length, q. start, q. end, s. start, s. end, evalue
-# 1 hits found
+BLASTN 2.8.1+
+Query: just_a_random_sequence
+Database: P23star_random_sequence_search
+Fields: query id, subject id, alignment length, subject length, q. start, q. end, s. start, s. end, evalue
+1 hits found
+
 just_a_random_sequence	c_000000000002	876	213522	1	876	44352	43477	0.0
-# BLAST processed 1 queries
+
+BLAST processed 1 queries
 
 
-# BLASTN 2.8.1+
-# Query: just_a_random_sequence
-# Database: Mi3_random_sequence_search
-# 0 hits found
-# BLAST processed 1 queries
+BLASTN 2.8.1+
+Query: just_a_random_sequence
+Database: Mi3_random_sequence_search
+0 hits found
+BLAST processed 1 queries
 
 
-#And now I want them to blastn the query sequence against the newly installed NCBI reference from Markus!
+And now I want them to blastn the query sequence against the newly installed NCBI reference from Markus!
 
+# ALIGNMENT AND TREES
 
+In your home (or your preferred directory), create a directory to start playing around with trees :)
+
+```
+cd ~
+mkdir trees
+
+````
