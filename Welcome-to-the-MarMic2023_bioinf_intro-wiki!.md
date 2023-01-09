@@ -18,7 +18,7 @@ ls -l
 >
 > Lottalein2_Lottalein2_nocov.2.fasta
 
-There is also a .fa file in there.\t
+There is also a .fa file in there.    
 .fasta and .fa are both fasta files. Endings can be freely interchanged. You learned in the lecture this morning a little bit about common files formats in bioinformatics. .fa and .fasta can be AA or nucleotides. Here we work with nucleotide files (ATGC).
 
 > random_sequence.fa
@@ -31,9 +31,8 @@ less random_sequence.fa
 cat random_sequence.fa
 ```
 
-We are going to blast the random sequence against a reference.\t
-Pick one of the three files that end with .fasta, they can be used as a first reference.\t
-\t
+We are going to blast the random sequence against a reference.    
+Pick one of the three files that end with .fasta, they can be used as a first reference.    
 To be used by the blast command, we need to index the references:
 
 makeblastdb -in P23star_CONCOCT_Bin_26-contigs.fasta -out P23star_random_sequence_search -dbtype nucl -title “P23star_contigs” -parse_seqids
