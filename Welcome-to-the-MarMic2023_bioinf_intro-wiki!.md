@@ -35,15 +35,17 @@ We are going to blast the random sequence against a reference.
 Pick one of the three files that end with .fasta, they can be used as a first reference.    
 To be used by the blast command, we need to index the references:
 
+```
 makeblastdb -in P23star_CONCOCT_Bin_26-contigs.fasta -out P23star_random_sequence_search -dbtype nucl -title “P23star_contigs” -parse_seqids
 makeblastdb -in Mi3_METABAT_2-contigs.fasta -out Mi3_random_sequence_search -dbtype nucl -title “Mi3_contigs” -parse_seqids
 makeblastdb -in Lottalein2_Lottalein2_nocov.2.fasta -out Lottalein2_random_sequence_search -dbtype nucl -title “Lottalein2_contigs” -parse_seqids
+```
 
--in: the fasta file that will be used to build the reference database
--out: a new name for the reference database
--dbtype: what data you have (here we have nucleotides, it could also be AA)
--title: name for the index files that will be created
--parse_seqids: This flag indicates that the sequence IDs from the FASTA file should be included in the database so that they can be used in outputs as well as by other tools.
+-in: the fasta file that will be used to build the reference database    
+-out: a new name for the reference database    
+-dbtype: what data you have (here we have nucleotides, it could also be AA)    
+-title: name for the index files that will be created    
+-parse_seqids: This flag indicates that the sequence IDs from the FASTA file should be included in the database so that they can be used in outputs as well as by other tools.    
 
 
 # Many new files were created:
