@@ -1,9 +1,9 @@
-Welcome to the MarMic2023_bioinf_intro wiki!
+# Welcome to the MarMic2023_bioinf_intro wiki!
 
-# change directory to your working directory
+## # change directory to your working directory
 cd /groups/misc/eei/marmic_2023
 
-# Look into the directory. There are 3 fasta files in there:
+## # Look into the directory. There are 3 fasta files in there:
 
 ls -l
 
