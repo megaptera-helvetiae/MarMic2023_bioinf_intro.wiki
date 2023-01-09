@@ -122,3 +122,8 @@ You should find a set of RecA genes and a set of SoxB genes. These were extracte
 Now you are going to align these genes
 
 ```
+mkdir output
+mkdir output/align
+mafft --maxiterate 1000 --localpair --thread 4 input/soxb_extraction.fna > output/align/soxb_mafft_aligned.fa
+
+```
