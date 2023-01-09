@@ -127,3 +127,9 @@ mkdir output/align
 mafft --maxiterate 1000 --localpair --thread 4 input/soxb_extraction.fna > output/align/soxb_mafft_aligned.fa
 
 ```
+
+Visualize your alignment in Aliview
+
+```
+aliview output/align/soxb_mafft_aligned.fa
+```
