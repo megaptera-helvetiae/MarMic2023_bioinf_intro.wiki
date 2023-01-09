@@ -110,5 +110,15 @@ In your home (or your preferred directory), create a directory to start playing 
 ```
 cd ~
 mkdir trees
-
+cd trees
 ````
+Copy the input directory with the selected sequences that we chose for you
+
+```
+cp -r /bioinf/courses/marmic-bioinf-intro/week1/trees/input .
+ls -R
+```
+You should find a set of RecA genes and a set of SoxB genes. These were extracted from a set of MAGs of lucinid clam symbionts.
+Now you are going to align these genes
+
+```
