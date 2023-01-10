@@ -126,7 +126,7 @@ Copy the input directory with the selected sequences that we chose for you
 
 ```
 cp -r /bioinf/courses/marmic-bioinf-intro/week1/tree-tutorial/input .
-ls -R #check that directory with files were copied
+ls -R #check that the directory and files were copied correctly
 ```
 
 You should see three fasta (`.fna`) files in the `input` directory: a set of RecA sequences, a set of SoxB sequences, and a set of 16S sequences. These were extracted from a set of MAGs of lucinid clam symbionts.
@@ -168,7 +168,7 @@ iqtree -s output/align/16s_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 
 mv output/align/*fa.* output/iqtree #move the iqtree output to iqtree directory
 ```
-Now let's take a look at the output! First, go to the directory where we moved all the iqtree output, and look which files you got:
+Now let's take a look at the output. First, go to the directory where we moved all the iqtree output, and look which files you got:
 
 ```
 cd output/iqtree
@@ -178,7 +178,7 @@ ls
 You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
 
 * Chose one of the three gene trees (16s, soxb or reca):
-  * Skim through the `.treefile` and `.iqtree`  files (use `cat` , `nano` , `less` , etc) 
+  * Skim through the `.treefile` and `.iqtree` files of the gene you chose (use `cat` , `nano` , `less` , etc) 
     * What can you find in each file? Tip: take a look at the [iqtree manual](http://www.iqtree.org/doc/Tutorial)
     * What is Newick format?
     * Which substitution model did iqtree choose for the alignment you chose? A little tip [here](http://www.iqtree.org/doc/Substitution-Models)
