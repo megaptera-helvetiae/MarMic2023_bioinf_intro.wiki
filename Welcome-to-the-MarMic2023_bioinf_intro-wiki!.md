@@ -33,6 +33,7 @@ cat random_sequence.fa
 
 We are going to blast the random sequence against a reference.    
 Pick one of the three files that end with .fasta, they can be used as a first reference.    
+Any fasta file can BTW be used as a reference database!    
 To be used by the blast command, we need to index the references:
 
 ```
@@ -50,22 +51,26 @@ makeblastdb -in Lottalein2_Lottalein2_nocov.2.fasta -out Lottalein2_random_seque
 
 Many new files were created:
 
+```
 ls -l
+```
 
 Now we will blast our mysterious random sequence against the newly created database:
 
+```
 blastn -query random_sequence.fa -db P23star_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out P23star_random_sequence_blastn_top6.txt -num_threads 4
 blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out Mi3_random_sequence_blastn_top6.txt -num_threads 4
+```
 
--query: the sequence we are using to search
--db: the reference database
--max_target_seqs: how many hits we want to keep
--max_hsps: only the best HSP per hit
--evalue: 0.001 is very often used in the literature
--outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.
--num_threads: we use four processors to speed up the computation
+-query: the sequence we are using to search    
+-db: the reference database    
+-max_target_seqs: how many hits we want to keep    
+-max_hsps: only the best HSP per hit    
+-evalue: 0.001 is very often used in the literature    
+-outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.    
+-num_threads: we use four processors to speed up the computation    
 
->just_a_random_sequence
+> >just_a_random_sequence
 atggcactgcgtcaatgtgcaatctacggcaaaggtggtatcggcaagtctaccacgacc
 cagaatctggtagcaggtcttgctgaactgggtaaaaaggtcatgatcgtcggctgcgat
 cccaaggcggattccacccgtctgattctgcactccaaggcgcagaacaccatcatggag
@@ -81,9 +86,9 @@ gctgagattcgccgtatgacagtgatcgagtacgacccgactcacaagcaggccgatgag
 tatcgtaccctggcgcagaaggtcatcgacaacaagatgttggttatcccagagccctgc
 accatggatgagctggaagacctgctcatggagttcggcatcatggaagaggaagacgag
 agcatcgtcggccagaccgcggctgccgaagcctga
+>
 
-
-BLASTN 2.8.1+
+> BLASTN 2.8.1+
 Query: just_a_random_sequence
 Database: P23star_random_sequence_search
 Fields: query id, subject id, alignment length, subject length, q. start, q. end, s. start, s. end, evalue
@@ -99,7 +104,7 @@ Query: just_a_random_sequence
 Database: Mi3_random_sequence_search
 0 hits found
 BLAST processed 1 queries
-
+>
 
 And now I want them to blastn the query sequence against the newly installed NCBI reference from Markus!
 
