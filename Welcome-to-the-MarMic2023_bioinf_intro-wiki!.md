@@ -70,6 +70,8 @@ blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs
 -outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.    
 -num_threads: we use four processors to speed up the computation    
 
+Here is the query sequence:
+
 >just_a_random_sequence
 atggcactgcgtcaatgtgcaatctacggcaaaggtggtatcggcaagtctaccacgacc
 cagaatctggtagcaggtcttgctgaactgggtaaaaaggtcatgatcgtcggctgcgat
@@ -87,6 +89,7 @@ tatcgtaccctggcgcagaaggtcatcgacaacaagatgttggttatcccagagccctgc
 accatggatgagctggaagacctgctcatggagttcggcatcatggaagaggaagacgag
 agcatcgtcggccagaccgcggctgccgaagcctga    
 
+Here are two of my outputs from the first blastn command:
 
 > BLASTN 2.8.1+
 Query: just_a_random_sequence
@@ -96,6 +99,8 @@ Fields: query id, subject id, alignment length, subject length, q. start, q. end
 just_a_random_sequence	c_000000000002	876	213522	1	876	44352	43477	0.0
 BLAST processed 1 queries
 >
+
+Why do you think the second blast did not result in any hits?
 
 >BLASTN 2.8.1+
 Query: just_a_random_sequence
