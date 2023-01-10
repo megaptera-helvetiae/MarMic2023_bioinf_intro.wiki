@@ -70,7 +70,7 @@ blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs
 -outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.    
 -num_threads: we use four processors to speed up the computation    
 
-> >just_a_random_sequence
+>just_a_random_sequence
 atggcactgcgtcaatgtgcaatctacggcaaaggtggtatcggcaagtctaccacgacc
 cagaatctggtagcaggtcttgctgaactgggtaaaaaggtcatgatcgtcggctgcgat
 cccaaggcggattccacccgtctgattctgcactccaaggcgcagaacaccatcatggag
@@ -85,21 +85,19 @@ gctgccaagctgggtacccagatggtccacttcgttccccgcgataacgcggtacagcgt
 gctgagattcgccgtatgacagtgatcgagtacgacccgactcacaagcaggccgatgag
 tatcgtaccctggcgcagaaggtcatcgacaacaagatgttggttatcccagagccctgc
 accatggatgagctggaagacctgctcatggagttcggcatcatggaagaggaagacgag
-agcatcgtcggccagaccgcggctgccgaagcctga
->
+agcatcgtcggccagaccgcggctgccgaagcctga    
+
 
 > BLASTN 2.8.1+
 Query: just_a_random_sequence
 Database: P23star_random_sequence_search
 Fields: query id, subject id, alignment length, subject length, q. start, q. end, s. start, s. end, evalue
 1 hits found
-
 just_a_random_sequence	c_000000000002	876	213522	1	876	44352	43477	0.0
-
 BLAST processed 1 queries
+>
 
-
-BLASTN 2.8.1+
+>BLASTN 2.8.1+
 Query: just_a_random_sequence
 Database: Mi3_random_sequence_search
 0 hits found
