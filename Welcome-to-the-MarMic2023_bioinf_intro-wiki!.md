@@ -215,7 +215,7 @@ Now for the moment of truth:
    - Which gene tree has more resolution?
    - Does this correlate to what we observed in the alignments? 
 
-9. Lets play around a bit in [iTol](https://itol.embl.de/help.cgi#annot) and make pretty trees :) 
+9. Let's play around a bit iTol and make pretty trees :). You can find some help [here](https://itol.embl.de/help.cgi#annot)  
 
 
 
