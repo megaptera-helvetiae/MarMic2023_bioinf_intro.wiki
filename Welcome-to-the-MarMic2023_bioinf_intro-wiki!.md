@@ -210,9 +210,10 @@ Now for the moment of truth:
 
 <img width="440" alt="image" src="https://user-images.githubusercontent.com/57356919/211578981-79dfe6f5-92af-45cb-adb4-38701468cb70.png">
 
-8. Compare the Bootstrap values of the three trees. 
+8. Compare the Bootstrap values, topology and branch lengths of the three trees. 
    - What is striking? 
    - Which gene tree has more resolution?
+   - Which gene tree has better support?
    - Does this correlate to what we observed in the alignments? 
 
 9. Let's play around a bit iTol and make pretty trees :). You can find some help [here](https://itol.embl.de/help.cgi#annot)  
