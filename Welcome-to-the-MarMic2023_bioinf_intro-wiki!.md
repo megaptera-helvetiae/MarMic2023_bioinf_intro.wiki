@@ -1,7 +1,7 @@
 # SCRIPTING AND SLURM
 
 *Exercise 1:*    
-Write a bash script that allows you to create a new directory in your home folder. Inside that directory there should be two text files. One text file contains your name and in the other file there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add the date and time you wrote the message manually and you add a command that will print the date and time when somebody reads it.
+Write a bash script that allows you to create a new directory in your home folder. Inside that directory there should be two text files. One text file contains your name and in the other file there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add the date and time you wrote the message manually and you add a command that will print the date and time every time when somebody runs the bash script.
 
 
 
