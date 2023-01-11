@@ -18,8 +18,6 @@ Here are some tools/commands you might need:
 *Exercise 2:*
 
 
-
-
 # BLAST
 
 Change directory to your working directory
