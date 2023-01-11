@@ -15,6 +15,9 @@ Here are some tools/commands you might need:
 `chmod`
 `sh`
 
+**Also, don't forget to go to GOOGLE for help**
+
+
 *Exercise 2:*
 
 
