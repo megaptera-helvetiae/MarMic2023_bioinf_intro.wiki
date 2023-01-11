@@ -24,7 +24,7 @@ Here are some tools/commands you might need:
 You can choose if you want to write a script or run a loop manually in the command line. In the end, we want to add the current date to the name of the text files from the previous exercises. 
 
 * specify variables
-* loop (for .. in .. do ... done)
+* loop (for .. in .. do ... done) \
 `mv`
 `date +%F`
 
