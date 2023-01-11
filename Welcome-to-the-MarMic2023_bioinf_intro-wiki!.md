@@ -5,7 +5,7 @@ Write a bash script that allows you to create a new directory in your home folde
 
 Here are some tools/commands you might need:
 
-'#!/bin/bash'
+`#!/bin/bash`
 `nano`
 `touch`
 `mkdir`
