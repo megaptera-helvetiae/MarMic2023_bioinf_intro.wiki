@@ -1,6 +1,6 @@
 # SCRIPTING AND SLURM
 
-**Exercise 1:**  
+***Exercise 1:*** 
 Write a bash script that allows you to create a new directory in your home folder. Inside that directory there should be two text files. One text file contains your name and in the other file there is a little message you write about our lives today to be read by a person in 200 years from now.
 
 
