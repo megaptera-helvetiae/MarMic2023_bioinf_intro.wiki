@@ -36,6 +36,20 @@ Here are some tools/commands you might need:
 `do`
 `done`
 
+*Exercise 3:*    
+High performance computing servers (HPCs) often have very strict policies about data storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results and then delete all the rest. To enforce this practice, IT or server managers will delete all your file when they reach a specific age. 
+
+If you want to protect your data from getting old, you can apply the following life hack:    
+Touch all the files in your working directory to keep them young. Additionally, you need to recursively go into all the downstream directories too and touch all the files there as well.    
+
+Please write this life hack.    
+
+Here are some tools/commands you might need:
+
+`find`
+`touch`
+`.`    
+
 *Surplus Exercise:*
 
 You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
