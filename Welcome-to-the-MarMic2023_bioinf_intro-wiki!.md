@@ -18,7 +18,7 @@ Here are some tools/commands you might need:
 **Also, don't forget to go to GOOGLE for help**
 
 
-*Exercise 2:*
+*Exercise 2:*    
 In the following directory, you can find a bunch of fasta files. These are paired reads. R1 and R2 always belong together (paired-end sequencing). 
 ```   
 cd /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/
