@@ -1,7 +1,7 @@
 # SCRIPTING AND SLURM
 
 *Exercise 1:*    
-Write a bash script that allows you to create a new directory in your home folder. Inside that directory, there should be two text files. One text file contains your name and in the other file, there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add the date and time you wrote the message manually and you add a command that will print the date and time every time when somebody runs the bash script. **Comment your script so you remember why you wrote what you wrote when you wrote it**.
+Write a bash script that allows you to create a new directory in your home folder. Inside that directory, there should be two text files. One text file contains your name and in the other text file, there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add date and time manually. Furthermore, you add a command that will print the date and time every time when somebody runs the bash script. **Comment your script so you remember why you wrote what you wrote when you wrote it**.
 
 Here are some tools/commands you might need:
 
@@ -19,6 +19,22 @@ Here are some tools/commands you might need:
 
 
 *Exercise 2:*
+In the following directory, you can find a bunch of fasta files. These are paired reads. R1 and R2 always belong together (paired-end sequencing). 
+```   
+cd /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorials/
+ls -ltrh
+```
+Now please write a bash script that will create individual directories for R1 and R2 and move the R1 files to R1 directory and the R2 files to R2 directory.    
+
+Here are some tools/commands you might need:
+
+`#!/bin/bash`
+`mkdir`
+`cp`
+`mv`
+`for`
+`do`
+`done`
 
 *Advanced Exercise B:*
 
