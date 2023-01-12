@@ -72,13 +72,11 @@ On the next line in the nano script, you can run the command for sequence filter
 How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/ ???   
 (Remember, each sample has an R1/R2 sequence pair.)    
 
-Here are some tools/commands you might need:    
+Here are some tools/commands you might need: 
+* loop (for .. in .. do ... done) \   
 `nano`
-`for`
 `#!/bin/bash`
-`#SBATCH`
-`do`
-`done`   
+`#SBATCH`       
 
 
 # BLAST
