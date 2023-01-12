@@ -36,9 +36,9 @@ Here are some tools/commands you might need:
 `do`
 `done`
 
-*Advanced Exercise B:*
+*Surplus Exercise:*
 
-You can choose if you want to write a script or run a loop manually in the command line. In the end, we want to add the current date to the name of the text files from the previous exercises. 
+You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
 
 * specify variables
 * loop (for .. in .. do ... done) \
