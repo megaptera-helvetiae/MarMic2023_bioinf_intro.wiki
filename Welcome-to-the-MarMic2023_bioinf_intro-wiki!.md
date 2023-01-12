@@ -58,6 +58,28 @@ You can choose if you want to write a script or run a loop manually in the comma
 `mv`
 `date +%F`
 
+*SLURM Exercise:*    
+Now it is time for you to write a slurm script and submit it to our smallmem machines here in Bremen!!!
+Set up your slurm script in nano and name it "filtering.sh".    
+Jour job name is "filtering".    
+You want to use the basic partition.    
+You are allocating 8 CPUs per task and 1GB of memory.    
+Please also remember to name an output file and an error file for the standard output.    
+Inside your script, you load your filtering module.    
+On the next line in the nano script, you can run the command for sequence filtering with default parameters.    
+
+*Advance SLURM Exercise:*    
+How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/ ???   
+(Remember, each sample has an R1/R2 sequence pair.)    
+
+Here are some tools/commands you might need:    
+`nano`
+`for`
+`#!/bin/bash`
+`#SBATCH`
+`do`
+`done`   
+
 
 # BLAST
 
