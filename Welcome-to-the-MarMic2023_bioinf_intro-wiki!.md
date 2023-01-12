@@ -35,10 +35,10 @@ You can choose if you want to write a script or run a loop manually in the comma
 Change directory to your working directory
 
 ```
-cd /bioinf/courses/
+cd /bioinf/courses/marmic-bioinf-intro/week1/blast-tutorial
 ```
 
-Look into the directory. There are 3 fasta files in there:
+Look into the directory. There are 3 .fasta files in there:
 
 ```
 ls -l
@@ -90,7 +90,7 @@ ls -l
 Now we will blast our mysterious random sequence against the newly created database:
 
 ```
-blastn -query random_sequence.fa -db P23star_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out P23star_random_sequence_blastn_top6.txt -num_threads 4
+blastn -query random_sequence.fa -db P23star_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out P23star_random_sequence_blastn_top6.txt -num_threads 4    
 blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out Mi3_random_sequence_blastn_top6.txt -num_threads 4
 ```
 
@@ -142,6 +142,8 @@ BLAST processed 1 queries
 >
 
 And now I want them to blastn the query sequence against the newly installed NCBI reference from Markus!
+
+*Here add code for blasting big database*
 
 # ALIGNMENT AND TREES
 
