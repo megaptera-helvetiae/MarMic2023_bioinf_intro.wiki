@@ -21,7 +21,7 @@ Here are some tools/commands you might need:
 *Exercise 2:*
 In the following directory, you can find a bunch of fasta files. These are paired reads. R1 and R2 always belong together (paired-end sequencing). 
 ```   
-cd /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorials/
+cd /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/
 ls -ltrh
 ```
 Now please write a bash script that will create individual directories for R1 and R2 and move the R1 files to R1 directory and the R2 files to R2 directory.    
