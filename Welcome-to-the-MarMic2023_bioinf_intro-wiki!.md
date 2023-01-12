@@ -37,15 +37,14 @@ Here are some tools/commands you might need:
 `done`
 
 *Exercise 3:*    
-High performance computing servers (HPCs) often have very strict policies about data storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results and then delete all the rest. To enforce this practice, IT or server managers will delete all your file when they reach a specific age. 
+High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.    
 
 If you want to protect your data from getting old, you can apply the following life hack:    
 Touch all the files in your working directory to keep them young. Additionally, you need to recursively go into all the downstream directories too and touch all the files there as well.    
 
-Please write this life hack.    
+Please write this life hack.
 
-Here are some tools/commands you might need:
-
+Here are some tools/commands you might need:    
 `find`
 `touch`
 `.`    
