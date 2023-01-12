@@ -70,7 +70,7 @@ Inside your script, you load your filtering module.
 On the next line in the nano script, you can run the command for sequence filtering with default parameters.    
 
 *Advanced SLURM Exercise:*    
-How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/ ???   
+How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw/ ???   
 (Remember, each sample has an R1/R2 sequence pair.)    
 
 Here are some tools/commands you might need:   
