@@ -53,8 +53,9 @@ Here are some tools/commands you might need:
 
 You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
 
-* specify variables
-* loop (for .. in .. do ... done) \
+Here are some tools/commands you might need:    
+specify variables    
+loop (for .. in .. do ... done)    
 `mv`
 `date +%F`
 
@@ -73,7 +74,7 @@ How would you now run a separate job for all your fasta file pairs in /bioinf/co
 (Remember, each sample has an R1/R2 sequence pair.)    
 
 Here are some tools/commands you might need: 
-* loop (for .. in .. do ... done) \   
+loop (for .. in .. do ... done)  
 `nano`
 `#!/bin/bash`
 `#SBATCH`       
