@@ -27,6 +27,7 @@ In the following directory, you can find a bunch of fasta files. These are paire
 cd /bioinf/courses/marmic-bioinf-intro/week1/loops-scripting-tutorial/
 ls -ltrh
 ```
+<br/>
 Create a folder and pull all the sequences with a specific prefix in their name into that folder.    
 
 #### Exercise 2.2:     
