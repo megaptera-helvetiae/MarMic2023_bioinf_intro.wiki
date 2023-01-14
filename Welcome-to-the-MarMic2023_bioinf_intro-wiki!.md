@@ -48,7 +48,7 @@ Here are some tools/commands you might need:
 In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
 Rename all files and add either blablabla or the current date to the filename.     
 
-#### Exercise 4:   
+### Exercise 4:   
 High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.    
 
 If you want to protect your data from getting old, you can apply the following life hack:    
@@ -61,7 +61,7 @@ Here are some tools/commands you might need:
 `touch`
 `.`    
 
-#### Surplus Exercise:    
+### Surplus Exercise:    
 You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
 
 Here are some tools/commands you might need:    
@@ -70,7 +70,7 @@ Here are some tools/commands you might need:
 `mv`
 `date +%F`
 
-#### SLURM Exercise:    
+### SLURM Exercise:    
 Now it is time for you to write a slurm script and submit it to our smallmem machines here in Bremen!!!
 Set up your slurm script in nano and name it "filtering.sh".    
 Jour job name is "filtering".    
@@ -80,7 +80,7 @@ Please also remember to name an output file and an error file for the standard o
 Inside your script, you load your filtering module.    
 On the next line in the nano script, you can run the command for sequence filtering with default parameters.    
 
-#### Advanced SLURM Exercise:    
+### Advanced SLURM Exercise:    
 How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw/ ???   
 (Remember, each sample has an R1/R2 sequence pair.)    
 
