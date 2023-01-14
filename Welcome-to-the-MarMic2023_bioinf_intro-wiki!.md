@@ -45,7 +45,6 @@ Here are some tools/commands you might need:
 `done`
 
 *Exercise 3:*   
-
 In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
 Rename all files and add either blablabla or the current date to the filename.     
 
