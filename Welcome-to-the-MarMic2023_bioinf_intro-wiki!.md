@@ -32,7 +32,6 @@ Create a folder and pull all the sequences with a specific prefix in the name in
 Count the headers of different files.    
 
 *Exercise 2.3:*     
-
 Now please write a bash script that will create individual directories for R1 and R2 and move the R1 files to R1 directory and the R2 files to R2 directory.    
 
 Here are some tools/commands you might need:
@@ -59,7 +58,6 @@ Here are some tools/commands you might need:
 `.`    
 
 *Surplus Exercise:*
-
 You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
 
 Here are some tools/commands you might need:    
