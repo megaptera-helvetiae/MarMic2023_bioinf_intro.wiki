@@ -31,7 +31,8 @@ Create a folder and pull all the sequences with a specific prefix in their name 
 <br/> 
 
 #### Exercise 2.2:     
-Count the headers in each file.    
+Count the headers in each file.   
+<br/> 
 
 #### Exercise 2.3:     
 Now please write a bash script that will create individual directories for R1 and R2 and move the R1 files to R1 directory and the R2 files to R2 directory.    
