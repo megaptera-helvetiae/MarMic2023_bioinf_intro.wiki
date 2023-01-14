@@ -19,6 +19,8 @@ Here are some tools/commands you might need:
 
 **Also, don't forget to go to GOOGLE for help**
 
+
+
 ### Exercises 2 - this is all about looping:     
 #### Exercise 2.1:    
 In the following directory, you can find a bunch of fasta files. These are paired reads. R1 and R2 always belong together (paired-end sequencing). 
