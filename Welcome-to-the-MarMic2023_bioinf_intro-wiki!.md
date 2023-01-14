@@ -49,7 +49,7 @@ Here are some tools/commands you might need:
 ### Exercise 3:   
 In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
 Rename all files and add either blablabla or the current date to the filename.  
-<br/><br/>   
+<br/>
 
 ### Exercise 4:   
 High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.    
@@ -67,7 +67,6 @@ Here are some tools/commands you might need:
 
 ### Surplus Exercise:    
 You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
-<br/><br/>
 
 Here are some tools/commands you might need:    
 `specify variables`    
@@ -85,7 +84,7 @@ You are allocating 8 CPUs per task and 1GB of memory.
 Please also remember to name an output file and an error file for the standard output.    
 Inside your script, you load your filtering module.    
 On the next line in the nano script, you can run the command for sequence filtering with default parameters.  
-<br/><br/>  
+<br/>
 
 ### Advanced SLURM Exercise:    
 How would you now run a separate job for all your fasta file pairs in /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw/ ???   
