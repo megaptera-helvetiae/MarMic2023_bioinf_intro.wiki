@@ -30,7 +30,7 @@ ls -ltrh
 Create a folder and pull all the sequences with a specific prefix in the name into that folder.    
 
 #### Exercise 2.2:     
-Count the headers of different files.    
+Count the headers in each file.    
 
 #### Exercise 2.3:     
 Now please write a bash script that will create individual directories for R1 and R2 and move the R1 files to R1 directory and the R2 files to R2 directory.    
