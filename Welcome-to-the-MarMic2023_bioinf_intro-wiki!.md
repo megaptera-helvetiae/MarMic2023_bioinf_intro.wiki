@@ -18,7 +18,8 @@ Here are some tools/commands you might need:
 `sh`
 
 **Also, don't forget to go to GOOGLE for help**
-
+&nbsp; 
+&nbsp; 
     
 ### Exercises 2 - this is all about looping:     
 #### Exercise 2.1:    
