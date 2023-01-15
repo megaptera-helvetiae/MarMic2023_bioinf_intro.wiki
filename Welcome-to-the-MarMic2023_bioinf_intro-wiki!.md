@@ -48,14 +48,26 @@ Here are some tools/commands you might need:
 `done`
 <br/><br/>
 
-### Exercise 3: 
+### Exercise 3.1: 
 In the folder /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw you can find the following Illumina sequencing raw reads:
 <img width="1044" alt="image" src="https://user-images.githubusercontent.com/95874560/212557966-08a13e04-c571-4585-bc58-ec6a887ceb86.png">
 
-  
-In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
-Rename all files and add either blablabla or the current date to the filename.  
-<br/>
+To make following work with these files easier, we would like to rename them. Since we are a bit lazy and doing that manually at some point with >50 files is just a big pain, we'd love to use a loop here. 
+
+1. Please copy all files into a new folder ( `mkdir`) in your home directory. 
+
+--- insert explanation of raw read names ---
+
+2. Relevant information of the name are the library and the R1/ R2. 
+3. Please rename the reads in a way that we have the library name and the read direction in the filename. 
+
+### Exercise 3.2: 
+
+Now, we would like to add the current date to the filename to make it easier to remember, when we worked with them.
+
+Finally, our filenames should look similar to this one: 
+<img width="803" alt="image" src="https://user-images.githubusercontent.com/95874560/212559860-96ca137a-b6b5-4d4a-9f17-307e3f17c0ee.png">
+
 
 ### Exercise 4:   
 High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.    
