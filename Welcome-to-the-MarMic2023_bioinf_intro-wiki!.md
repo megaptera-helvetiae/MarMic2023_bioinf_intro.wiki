@@ -48,7 +48,9 @@ Here are some tools/commands you might need:
 `done`
 <br/><br/>
 
-### Exercise 3.1: 
+### Exercise 3 - going on with looping to keep our folders tidy and nice
+#### Exercise 3.1:
+ 
 In the folder /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw you can find the following Illumina sequencing raw reads:
 <img width="1044" alt="image" src="https://user-images.githubusercontent.com/95874560/212557966-08a13e04-c571-4585-bc58-ec6a887ceb86.png">
 
@@ -61,7 +63,7 @@ To make following work with these files easier, we would like to rename them. Si
 2. Relevant information of the name are the library and the R1/ R2. 
 3. Please rename the reads in a way that we have the library name and the read direction in the filename. 
 
-### Exercise 3.2: 
+#### Exercise 3.2: 
 
 Now, we would like to add the current date to the filename to make it easier to remember, when we worked with them.
 
