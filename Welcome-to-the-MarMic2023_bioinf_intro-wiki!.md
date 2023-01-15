@@ -17,7 +17,7 @@ Here are some tools/commands you might need:
 `chmod`
 `sh`
 
-**Also, don't forget to go to GOOGLE for help**
+**Also, don't forget to go to GOOGLE for help - every now and then you will need to do it**
 <br/><br/>
     
 ### Exercises 2 - this is all about looping:     
