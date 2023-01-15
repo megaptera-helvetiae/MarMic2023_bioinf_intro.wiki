@@ -48,7 +48,11 @@ Here are some tools/commands you might need:
 `done`
 <br/><br/>
 
-### Exercise 3:   
+### Exercise 3: 
+In the folder /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw you can find the following Illumina sequencing raw reads:
+<img width="1044" alt="image" src="https://user-images.githubusercontent.com/95874560/212557966-08a13e04-c571-4585-bc58-ec6a887ceb86.png">
+
+  
 In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
 Rename all files and add either blablabla or the current date to the filename.  
 <br/>
