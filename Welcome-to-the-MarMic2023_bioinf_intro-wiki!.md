@@ -154,11 +154,11 @@ makeblastdb -in Mi3_METABAT_2-contigs.fasta -out Mi3_random_sequence_search -dbt
 makeblastdb -in Lottalein2_Lottalein2_nocov.2.fasta -out Lottalein2_random_sequence_search -dbtype nucl -title “Lottalein2_contigs” -parse_seqids
 ```
 
--in: the fasta file that will be used to build the reference database    
--out: a new name for the reference database    
--dbtype: what data you have (here we have nucleotides, it could also be AA)    
--title: name for the index files that will be created    
--parse_seqids: This flag indicates that the sequence IDs from the FASTA file should be included in the database so that they can be used in outputs as well as by other tools.    
+* in: the fasta file that will be used to build the reference database    
+* out: a new name for the reference database    
+* dbtype: what data you have (here we have nucleotides, it could also be AA)    
+* title: name for the index files that will be created    
+* parse_seqids: This flag indicates that the sequence IDs from the FASTA file should be included in the database so that they can be used in outputs as well as by other tools.    
 
 
 Many new files were created:
@@ -167,20 +167,20 @@ Many new files were created:
 ls -l
 ```
 
-Now we will blast our mysterious random sequence against the newly created database:
+Now, we will blast our mysterious random sequence against the newly created database:
 
 ```
 blastn -query random_sequence.fa -db P23star_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out P23star_random_sequence_blastn_top6.txt -num_threads 4    
 blastn -query random_sequence.fa -db Mi3_random_sequence_search -max_target_seqs 6 -max_hsps 1 -evalue 1e-6 -outfmt "7 qseqid sseqid length q1 en slen qstart qend sstart send evalue" -out Mi3_random_sequence_blastn_top6.txt -num_threads 4
 ```
 
--query: the sequence we are using to search    
--db: the reference database    
--max_target_seqs: how many hits we want to keep    
--max_hsps: only the best HSP per hit    
--evalue: 0.001 is very often used in the literature    
--outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.    
--num_threads: we use four processors to speed up the computation    
+* query: the sequence we are using to search    
+* db: the reference database    
+* max_target_seqs: how many hits we want to keep    
+* max_hsps: only the best HSP per hit    
+* evalue: 0.001 is very often used in the literature    
+* outfmt: For the output we create a tab-separated output with comment lines creating columns for the query sequence ID, subject sequence ID, HSP alignment length, percentage identity of the alignment, subject sequence length, query sequence length, start and end positions in the query and subject, and the E value.    
+* num_threads: we use four processors to speed up the computation    
 
 Here is the query sequence:
 
