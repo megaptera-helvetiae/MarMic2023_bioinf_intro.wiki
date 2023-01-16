@@ -131,17 +131,10 @@ Look into the directory. There are 3 .fasta files in there:
 ls -l
 ```
 
-> Mi3_METABAT_2-contigs.fasta
->
-> P23star_CONCOCT_Bin_26-contigs.fasta
->
-> Lottalein2_Lottalein2_nocov.2.fasta
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/95874560/212649245-8ea8abf9-6805-43d4-8dae-65d99ab559fa.png">
 
 There is also a .fa file in there.    
 .fasta and .fa are both fasta files. Endings can be freely interchanged. You learned in the lecture this morning a little bit about common files formats in bioinformatics. .fa and .fasta can be AA or nucleotides. Here we work with nucleotide files (ATGC).
-
-> random_sequence.fa
->
 
 It is a short sequence, approximately 800bp long.
 
