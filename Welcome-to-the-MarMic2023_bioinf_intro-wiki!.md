@@ -82,15 +82,6 @@ Here are some tools/commands you might need:
 `.` 
 <br/><br/>   
 
-### Surplus Exercise:    
-You can choose if you want to write a script or run a loop manually in the command line. The goal is to add the current date to the name of the text files that were created in the previous exercises. 
-
-Here are some tools/commands you might need:    
-`specify variables`    
-`loop (for .. in .. do ... done)`   
-`mv`
-`date +%F`
-<br/><br/>
 
 ### SLURM Exercise:    
 Now it is time for you to write a slurm script and submit it to our smallmem machines here in Bremen!!!
