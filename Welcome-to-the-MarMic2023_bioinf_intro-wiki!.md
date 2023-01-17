@@ -57,9 +57,6 @@ In the folder /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw you can fin
 To make following work with these files easier, we would like to rename them. Since we are a bit lazy and doing that manually at some point with >50 files is just a big pain, we'd love to use a loop here. 
 
 1. Please copy all files into a new folder ( `mkdir`) in your home directory. 
-
---- insert explanation of raw read names ---
-
 2. Relevant information of the name are the library and the R1/ R2. 
 3. Please rename the reads in a way that we have the library name and the read direction in the filename. 
 
