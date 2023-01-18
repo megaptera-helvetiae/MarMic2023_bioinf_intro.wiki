@@ -115,6 +115,8 @@ Here are some tools/commands you might need:
 
 # BLAST
 
+##Excercise 1
+
 Copy this directory to your working directory
 
 ```
@@ -216,6 +218,9 @@ Database: Mi3_random_sequence_search
 0 hits found
 BLAST processed 1 queries
 >
+
+
+##Excercise 2
 
 And now I want them to blastn the query sequence against the newly installed NCBI reference from Markus!
 
