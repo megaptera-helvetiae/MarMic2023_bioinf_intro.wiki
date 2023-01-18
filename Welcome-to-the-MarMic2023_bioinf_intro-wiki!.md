@@ -228,7 +228,7 @@ Using the handout from the lecture "MarMic_blast_lecture_and_exercises_LGEW_2023
 <br/><br/>
 Hint: to speed up the process, you need to reduce the number of maximum target sequences to 6, the number of HSPS to 3, and you can set a low e-value. Don't forget to pipe to output into a terminal that it does not get lost in the standard output of the terminal.   
 <br/> 
-Second hint: Make sure you use a loop to target all reference databases in /bioinf/databases/ncbi/nr-20170215     
+Tip: You can use a loop to target all reference databases (nr.00, nr.01, etc.), or do it once against the file containing the full database (nr) in /bioinf/databases/ncbi/nr-20170215     
 <br/>
 
 # ALIGNMENT AND TREES
