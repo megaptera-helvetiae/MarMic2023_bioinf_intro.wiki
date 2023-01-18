@@ -224,7 +224,7 @@ And now I want them to blastn the query sequence against the newly installed NCB
 Go to `blast-tutorial/aa`    
 Here you will find the mysterious nucleotide sequence from your previous exercise. We translated it into an amino acid sequence for you.       
 <br/>
-Using the handout from the lecture "MarMic_blast_lecture_and_exercises_LGEW_20230115" find out to which gene your misterious sequence corresponds. To do this, blast this sequence against the full NCBI reference in `/bioinf/databases/ncbi/nr-20170215`.     
+Using the handout from the lecture "MarMic_blast_lecture_and_exercises_LGEW_20230115" find out to which gene your misterious sequence corresponds. To do this, blast this sequence against the full NCBI protein database in `/bioinf/databases/ncbi/nr-20170215`.     
 <br/><br/>
 Hint: to speed up the process, you need to reduce the number of maximum target sequences to 6, the number of HSPS to 3, and you can set a low e-value. Don't forget to pipe to output into a terminal that it does not get lost in the standard output of the terminal.   
 <br/> 
