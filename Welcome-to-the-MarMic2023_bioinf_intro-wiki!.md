@@ -115,10 +115,10 @@ Here are some tools/commands you might need:
 
 # BLAST
 
-Change directory to your working directory
+Copy this directory to your working directory
 
 ```
-cd /bioinf/courses/marmic-bioinf-intro/week1/blast-tutorial
+/bioinf/courses/marmic-bioinf-intro/week1/blast-tutorial
 ```
 
 Look into the directory. There are 3 .fasta files in there:
