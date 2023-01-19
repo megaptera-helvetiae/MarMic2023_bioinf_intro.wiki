@@ -300,7 +300,7 @@ cd output/iqtree
 ls
 ```
 
-You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
+You should have several files for each alignment. (How do you count how many files you have for each alignment?)
 
 * Chose one of the three gene trees (16s, soxb or reca):
   * Skim through the `.treefile` and `.iqtree` files of the gene you chose (use `cat` , `nano` , `less` , etc) 
