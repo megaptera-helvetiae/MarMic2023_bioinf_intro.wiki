@@ -456,11 +456,11 @@ png(filename="~/MarMic_16S_reads/errR_round1_filt.png")
 plotErrors(errR_round1_filt, nominalQ=TRUE)
 dev.off()
 ```
-
+### dada2 magic
+   
 Now we will dereplicate the reads and merge R1 and R2.    
-<br/>
-dereplicating means that we remove sequences that are 100% identical. This will reduce the computational demand.    
-merging will produce single sequence variants.
+- dereplicating means that we remove sequences that are 100% identical. This will reduce the computational demand.    
+- merging will produce single sequence variants.
 
 ```
 mergers_round1_filt <- vector("list", length(sample.names_round1_filt))
