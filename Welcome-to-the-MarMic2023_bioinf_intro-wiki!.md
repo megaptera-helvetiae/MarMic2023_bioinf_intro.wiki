@@ -486,7 +486,7 @@ write.table(seqtab_round1_filt, file="~/MarMic_16S_reads/seqtab_SNF.txt")
 # Just as a backup, we are also saving the R working dataset:
 saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to where you want sequence table saved
 ```
-### remove chimeras
+### removing chimeras
 ```
 seqtab.chim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", multithread=TRUE)
 ```
