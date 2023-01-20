@@ -456,3 +456,26 @@ png(filename="~/MarMic_16S_reads/errR_round1_filt.png")
 plotErrors(errR_round1_filt, nominalQ=TRUE)
 dev.off()
 ```
+
+Now we will dereplicate the reads and merge R1 and R2.    
+<br/>
+dereplicating means that we remove sequences that are 100% identical. This will reduce the computational demand.    
+merging will produce single sequence variants.
+
+```
+mergers_round1_filt <- vector("list", length(sample.names_round1_filt))
+names(mergers_round1_filt) <- sample.names_round1_filt
+for(sam in sample.names_round1_filt) {
+  cat("Processing:", sam, "\n")
+  derepF_round1_filt <- derepFastq(filtFs_round1_filt[[sam]])
+  ddF_round1_filt <- dada(derepF_round1_filt, err=errF_round1_filt, multithread=TRUE)
+  derepR_round1_filt <- derepFastq(filtRs_round1_filt[[sam]])
+  ddR_round1_filt <- dada(derepR_round1_filt, err=errR_round1_filt, multithread=TRUE)
+  merger_round1_filt <- mergePairs(ddF_round1_filt, derepF_round1_filt, ddR_round1_filt, derepR_round1_filt)
+  mergers_round1_filt[[sam]] <- merger_round1_filt
+}
+rm(derepF_round1_filt); rm(derepR_round1_filt)
+```
+This last step is the actual magic of dada2.    
+SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)
+
