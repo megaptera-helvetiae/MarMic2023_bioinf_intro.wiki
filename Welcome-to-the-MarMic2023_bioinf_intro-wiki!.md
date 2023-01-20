@@ -500,9 +500,25 @@ We will use a reference to assign taxonomy to our cleaned, non-chimeric sequence
 taxa_SNF <- assignTaxonomy(seqtab.chim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
 ```
 
-Save it again and then we are ready for a break.
+Save it again.
 
 ```
 saveRDS(seqtab.chim.SNF, "~/MarMic_16S_reads/seqtab_chim_SNF.rds")
 saveRDS(taxa_SNF, "~/MarMic_16S_reads/taxa_SNF.rds")
+```
+We can now make a table to show how many reads were filtered out at each step:
+
+```
+# assign the filtered reads to a variable out1:
+out1 <- filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpathF_round1, fastqFs_round1),
+                      rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, minLen = 100, trimLeft = 10, trimRight = 100,
+                      compress=TRUE, verbose=TRUE, multithread=TRUE)
+
+# pull out the read numbers from each output file along the way:
+track1 <- cbind(out1, rowSums(seqtab_round1_filt), rowSums(seqtab.chim.SNF))
+colnames(track1) <- c("input","filtered","tabled", "nonchim")
+rownames(track1) <- sample.names_round1_filt
+
+# How does the summary table look like?
+head(track1)
 ```
