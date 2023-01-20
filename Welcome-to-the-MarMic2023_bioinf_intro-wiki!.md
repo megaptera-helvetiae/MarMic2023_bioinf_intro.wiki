@@ -374,21 +374,21 @@ library(dada2); packageVersion("dada2")
 Your samples have been sequenced several times. This is the dataset of the first sequencing. This is why you find the string "round1" below. The following code will tell R where to find the input of raw sequences.
 
 ```
-pathF_round1  <- "~/MarMic_16S_reads/fastq/pathF" # CHANGE ME to the directory containing the fastq files before unzipping.
-pathR_round1 <- "~/MarMic_16S_reads/fastq/pathR"
+pathF_round1  <- "~/MarMic_16S_reads/fastq/pathF" # CHANGE ME to the directory containing the R1 fastq files before unzipping.
+pathR_round1 <- "~/MarMic_16S_reads/fastq/pathR" # CHANGE ME to the directory containing the R2 fastq files before unzipping.
 ```
 After we run the sequence filtering command in dada2, the cleaned reads will be put in a new directory called "calcul":
 ``` 
 filtpathF_round1 <- file.path(pathF_round1, "calcul") # Filtered forward files go into the pathF/calcul/ subdirectory
 filtpathR_round1 <- file.path(pathR_round1, "calcul") # ...
 ``` 
-The following code checks whether each read as a partner (remember paired-end sequencing!):
+The following code checks whether each read has a partner (remember paired-end sequencing!):
 ``` 
 fastqFs_round1 <- sort(list.files(pathF_round1, pattern="fastq.gz"))
 fastqRs_round1 <- sort(list.files(pathR_round1, pattern="fastq.gz"))
 if(length(fastqFs_round1) != length(fastqRs_round1)) stop("Forward and reverse files do not match.")
 ``` 
-Now we can finally filter the reads according to arbitrary thresholds and remove some bad quality nucleotide bases on each side of each read:
+Now we can finally filter the reads according to arbitrary thresholds:
 ``` 
 filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpathF_round1, fastqFs_round1),
               rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, minLen = 100,
