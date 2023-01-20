@@ -415,9 +415,9 @@ plotQualityProfile(SnameR_filt[1:5])
 Are you satisfied with the filtering or would you change any parameter(s)?    
 Use the `?` to see what filterAndTrim does, and what the various options are here.    
 <br/>
-*before cleaning*
+*before cleaning:*    
 ![raw](https://user-images.githubusercontent.com/38704725/213704686-692f4ab1-3cfb-4d0f-a7a9-b8ceb9cb6497.jpg)
-*after cleaning*
+*after cleaning:*    
 ![cleaned](https://user-images.githubusercontent.com/38704725/213704739-be434358-74b6-4971-847b-e8c74b9d4311.jpg)
 
 <br/>
