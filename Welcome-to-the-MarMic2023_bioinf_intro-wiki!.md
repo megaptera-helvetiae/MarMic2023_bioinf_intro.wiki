@@ -351,7 +351,7 @@ Now for the moment of truth:
 cp -r /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads ~/
 ```
 
-### dada2: 
+### dada2 installation: 
 Before you can start digging into the analysis, you have to set up your environment to be able to use some libraries in R.
 <br/>
 DADA2 is a software that is widely used for community analyses based on amplicon sequencing data. It takes you from raw data, through read cleaning, to taxonomic assignment. You can read more about it here: https://bioconductor.org/packages/devel/bioc/vignettes/dada2/inst/doc/dada2-intro.html
@@ -368,6 +368,8 @@ Once you have R up and running, you will load up the dada2 library and ask R wha
 ```
 library(dada2); packageVersion("dada2")
 ```
+### read filtering:
+
 Your samples have been sequenced several times. This is the dataset of the first sequencing. This is why you find the string "round1" below. The following code will tell R where to find the input of raw sequences.
 
 ```
@@ -391,4 +393,11 @@ filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpa
               rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, trimLeft = c(20,20),
               compress=TRUE, verbose=TRUE, multithread=TRUE)
 ```
-
+Let's have a look at some sequences before and after filtering.    
+Since all raw files already have their sample name in their filename, we can parse it out and call up samples individually:
+```
+SnameF <- sort(list.files(pathF_round1, pattern="_R1_001.fastq", full.names = TRUE))
+SnameR <- sort(list.files(pathFR_round1, pattern="_R2_001.fastq", full.names = TRUE))
+# Extract sample names, assuming filenames have format: SAMPLENAME_XXX.fastq
+sample.names <- sapply(strsplit(basename(fnFs), "_"), `[`, 1)
+```
