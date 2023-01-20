@@ -356,14 +356,8 @@ Before you can start digging into the analysis, you have to set up your environm
 <br/>
 DADA2 is a software that is widely used for community analyses based on amplicon sequencing data. It takes you from raw data, through read cleaning, to taxonomic assignment. You can read more about it here: https://bioconductor.org/packages/devel/bioc/vignettes/dada2/inst/doc/dada2-intro.html
 <br/><br/>
-Run the following commands in Mate Terminal from your home directory in ThinLinc:
-```
-export RSTUDIO_WHICH_R=/opt/software/R/R-4.0.3/bin/R
-```
-Now start the R statistics program through the terminal:
-```
-R
-```
+Activate your dada2 environment in your Mate Terminal in ThinLinc and start RStudio from the terminal.
+<br/><br/>
 Once you have R up and running, you will load up the dada2 library and ask R what library version is installed (for your documentation!):
 
 ```
