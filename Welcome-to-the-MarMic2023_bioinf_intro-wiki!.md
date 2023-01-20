@@ -403,14 +403,14 @@ sample.names <- sapply(strsplit(basename(SnameF), "_"), `[`, 1)
 ```
 Now we can plot the quality of (for example) the first five samples before filtering:
 ```
-plotQualityProfile(SnameF[1:2])
+plotQualityProfile(SnameF[1:5])
 ```
 And after filtering:
 ```
 SnameF_filt <- sort(list.files(filtpathF_round1, pattern="_R1_001.fastq", full.names = TRUE))
 SnameR_filt <- sort(list.files(filtpathR_round1, pattern="_R2_001.fastq", full.names = TRUE))
 sample.names.filt <- sapply(strsplit(basename(SnameF_filt), "_"), `[`, 1)
-plotQualityProfile(SnameF_filt[1:2])
+plotQualityProfile(SnameF_filt[1:5])
 ```
 Are you satisfied with the filtering or would you change any parameter(s)?
 <br/>
