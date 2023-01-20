@@ -521,4 +521,6 @@ rownames(track1) <- sample.names_round1_filt
 
 # How does the summary table look like?
 head(track1)
+
+write.table(track1, file="~/MarMic_16S_reads/read_stats.txt")
 ```
