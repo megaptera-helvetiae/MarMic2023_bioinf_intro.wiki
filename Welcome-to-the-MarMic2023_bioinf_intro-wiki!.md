@@ -390,7 +390,7 @@ if(length(fastqFs_round1) != length(fastqRs_round1)) stop("Forward and reverse f
 Now we can finally filter the reads according to arbitrary thresholds and remove some bad quality nucleotide bases on each side of each read:
 ``` 
 filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpathF_round1, fastqFs_round1),
-              rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, trimLeft = 10, trimRight = 10, minLen = 100,
+              rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, minLen = 100,
               compress=TRUE, verbose=TRUE, multithread=TRUE)
 ```
 Let's have a look at some sequences before and after filtering.    
@@ -412,6 +412,7 @@ SnameR_filt <- sort(list.files(filtpathR_round1, pattern="_R2_001.fastq", full.n
 sample.names.filt <- sapply(strsplit(basename(SnameF_filt), "_"), `[`, 1)
 plotQualityProfile(SnameF_filt[1:5])
 ```
-Are you satisfied with the filtering or would you change any parameter(s)?
+Are you satisfied with the filtering or would you change any parameter(s)?    
+Check ?filterAndTrim to learn about the parameters.
 <br/>
 <br/>
