@@ -343,10 +343,43 @@ Now for the moment of truth:
 
 9. Let's play around a bit iTol and make pretty trees :). You can find some help [here](https://itol.embl.de/help.cgi#annot)  
 
-# 16S amplicon analysis
+# 16S AMPLICON ANALYSIS
+*Copy the raw sequencing material to your home directory.*
+
+```
+cp -r /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads ~/
+```
 
 ### dada2: 
 Before you can start digging into the analysis, you have to set up your environment to be able to use some libraries in R.
+<br/>
+DADA2 is a software that is widely used for community analyses based on amplicon data. It takes you from raw data, through read cleaning, to taxonomic assignment. You can read more about it here: https://bioconductor.org/packages/devel/bioc/vignettes/dada2/inst/doc/dada2-intro.html
+<br/>
+```
+export RSTUDIO_WHICH_R=/opt/software/R/R-4.0.3/bin/R
+```
+Now start the R statistics program through the terminal:
+```
+R
+```
+Once you have R up and running, you will load up the dada2 library and ask R what library version is installed (for your documentation!):
 
+```
+library(dada2); packageVersion("dada2")
+```
+Your samples have been sequenced several time. This is the dataset of the first sequencing. The following code will tell R where to find the input of raw sequences.
 
+```
+pathF_round1  <- "~/MarMic_16S_reads/fastq/pathF" # CHANGE ME to the directory containing the fastq files before unzipping.
+pathR_round1 <- "~/MarMic_16S_reads/fastq/pathR"
+filtpathF_round1 <- file.path(pathF_round1, "calcul") # Filtered forward files go into the pathF/calcul/ subdirectory
+filtpathR_round1 <- file.path(pathR_round1, "calcul") # ...
+fastqFs_round1 <- sort(list.files(pathF_round1, pattern="fastq.gz"))
+fastqRs_round1 <- sort(list.files(pathR_round1, pattern="fastq.gz"))
+if(length(fastqFs_round1) != length(fastqRs_round1)) stop("Forward and reverse files do not match.")
+
+filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpathF_round1, fastqFs_round1),
+              rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, trimLeft = c(20,20),
+              compress=TRUE, verbose=TRUE, multithread=TRUE)
+```
 
