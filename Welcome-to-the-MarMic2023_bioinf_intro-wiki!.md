@@ -477,8 +477,8 @@ for(sam in sample.names_round1_filt) {
 rm(derepF_round1_filt); rm(derepR_round1_filt)
 ```
 This last step is the actual magic of dada2.    
-SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)
-<br/>
+SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)    
+<br/><br/>
 Now we will write a sequence table with the output of the dada2 magic. Having a table can be handy for running statistical tests or feeding this table as input into another analysis software.
 ```
 seqtab_round1_filt <- makeSequenceTable(mergers_round1_filt)
@@ -492,4 +492,17 @@ seqtab.chim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", mu
 ```
 **Do you know what chimeras are and why we need to remove them?**
 
+### assigning taxonomy
+Now this is one of the most crucial steps!!    
+We will use a reference to assign taxonomy to our cleaned, non-chimeric sequences. I downloaded two different reference databases for you from the SILVA database. You can choose one randomly - but make sure that not all your classmates pick the same!!
 
+```
+taxa_SNF <- assignTaxonomy(seqtab.chim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
+```
+
+Save it again and then we are ready for a break.
+
+```
+saveRDS(seqtab.chim.SNF, "~/MarMic_16S_reads/seqtab_chim_SNF.rds")
+saveRDS(taxa_SNF, "~/MarMic_16S_reads/taxa_SNF.rds")
+```
