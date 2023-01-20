@@ -424,3 +424,31 @@ use `?` to see what filterAndTrim does, and what the various options are here.
 <br/>
 <br/>
 
+Now we need to learn the error rates of our data. From the dada2 documentation: "The DADA2 algorithm makes use of a parametric error model (err) and every amplicon dataset has a different set of error rates. The `learnErrors` method learns this error model from the data by alternating estimation of the error rates and inference of sample composition until they converge on a jointly consistent solution. As in many machine-learning problems, the algorithm must begin with an initial guess, for which the maximum possible error rates in this data are used (the error rates if only the most abundant sequence is correct and all the rest are errors)." This step takes a while without producing on-screen output, so don't worry if nothing happens for a good few minutes.
+
+```
+filtpathF_round1_filt <- "~/Desktop/MarMic_16S_reads/fastq/pathF/calcul"
+filtpathR_round1_filt <- "~/Desktop/MarMic_16S_reads/fastq/pathR/calcul"
+filtFs_round1_filt <- list.files(filtpathF_round1_filt, pattern="fastq.gz", full.names = TRUE)
+filtRs_round1_filt <- list.files(filtpathR_round1_filt, pattern="fastq.gz", full.names = TRUE)
+sample.names_round1_filt <- sapply(strsplit(basename(filtFs_round1_filt), "_"), `[`, 1) # Assumes filename = samplename_XXX.fastq.gz
+sample.namesR_round1_filt <- sapply(strsplit(basename(filtRs_round1_filt), "_"), `[`, 1) # Assumes filename = samplename_XXX.fastq.gz
+if(!identical(sample.names_round1_filt, sample.namesR_round1_filt)) stop("Forward and reverse files do not match.")
+names(filtFs_round1_filt) <- sample.names_round1_filt
+names(filtRs_round1_filt) <- sample.names_round1_filt
+set.seed(1111113)
+# Learn forward error rates
+errF_round1_filt <- learnErrors(filtFs_round1_filt, nread=1e6, multithread=TRUE)
+# Learn reverse error rates
+errR_round1_filt <- learnErrors(filtRs_round1_filt, nread=1e6, multithread=TRUE)
+# Sample inference and merger of paired-end reads
+
+# Plot the visual output and save it into your working directory:
+png(filename="~/MarMic_16S_reads/errF_round1_filt.png")
+plotErrors(errF_round1_filt, nominalQ=TRUE)
+dev.off()
+
+png(filename="~/MarMic_16S_reads/errR_round1_filt.png")
+plotErrors(errR_round1_filt, nominalQ=TRUE)
+dev.off()
+```
