@@ -424,6 +424,8 @@ Use the `?` to see what filterAndTrim does, and what the various options are her
 <br/>
 <br/>
 
+### learning the error rate     
+
 Now we need to learn the error rates of our data. From the dada2 documentation: "The DADA2 algorithm makes use of a parametric error model (err) and every amplicon dataset has a different set of error rates. The `learnErrors` method learns this error model from the data by alternating estimation of the error rates and inference of sample composition until they converge on a jointly consistent solution. As in many machine-learning problems, the algorithm must begin with an initial guess, for which the maximum possible error rates in this data are used (the error rates if only the most abundant sequence is correct and all the rest are errors)." This step takes a while without producing on-screen output, so don't worry if nothing happens for a good few minutes.
 
 ```
