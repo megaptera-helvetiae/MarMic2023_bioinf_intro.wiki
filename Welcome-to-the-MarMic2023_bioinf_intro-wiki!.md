@@ -343,6 +343,10 @@ Now for the moment of truth:
 
 9. Let's play around a bit iTol and make pretty trees :). You can find some help [here](https://itol.embl.de/help.cgi#annot)  
 
+# 16S amplicon analysis
+
+### dada2: 
+Before you can start digging into the analysis, you have to set up your environment to be able to use some libraries in R.
 
 
 
