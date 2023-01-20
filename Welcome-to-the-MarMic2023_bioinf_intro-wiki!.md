@@ -399,5 +399,5 @@ Since all raw files already have their sample name in their filename, we can par
 SnameF <- sort(list.files(pathF_round1, pattern="_R1_001.fastq", full.names = TRUE))
 SnameR <- sort(list.files(pathFR_round1, pattern="_R2_001.fastq", full.names = TRUE))
 # Extract sample names, assuming filenames have format: SAMPLENAME_XXX.fastq
-sample.names <- sapply(strsplit(basename(fnFs), "_"), `[`, 1)
+sample.names <- sapply(strsplit(basename(SnameF), "_"), `[`, 1)
 ```
