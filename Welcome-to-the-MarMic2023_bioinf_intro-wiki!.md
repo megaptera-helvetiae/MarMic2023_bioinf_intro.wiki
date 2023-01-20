@@ -414,7 +414,7 @@ sample.names.filt <- sapply(strsplit(basename(SnameF_filt), "_"), `[`, 1)
 plotQualityProfile(SnameF_filt[1:5])
 ```
 Are you satisfied with the filtering or would you change any parameter(s)?    
-Check ?filterAndTrim to learn about the parameters.    
+use `?` to see what filterAndTrim does, and what the various options are here.    
 <br/>
 *before cleaning*
 ![raw](https://user-images.githubusercontent.com/38704725/213704686-692f4ab1-3cfb-4d0f-a7a9-b8ceb9cb6497.jpg)
