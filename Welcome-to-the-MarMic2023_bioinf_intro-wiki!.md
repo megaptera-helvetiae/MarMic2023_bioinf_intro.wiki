@@ -478,4 +478,18 @@ rm(derepF_round1_filt); rm(derepR_round1_filt)
 ```
 This last step is the actual magic of dada2.    
 SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)
+<br/>
+Now we will write a sequence table with the output of the dada2 magic. Having a table can be handy for running statistical tests or feeding this table as input into another analysis software.
+```
+seqtab_round1_filt <- makeSequenceTable(mergers_round1_filt)
+write.table(seqtab_round1_filt, file="~/MarMic_16S_reads/seqtab_SNF.txt")
+# Just as a backup, we are also saving the R working dataset:
+saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to where you want sequence table saved
+```
+### remove chimeras
+```
+seqtab.chim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", multithread=TRUE)
+```
+**Do you know what chimeras are and why we need to remove them?**
+
 
