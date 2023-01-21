@@ -489,7 +489,7 @@ saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to 
 ```
 seqtab.nochim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", multithread=TRUE)
 ```
-**Do you know what chimeras are and why we need to remove them?**
+**Do you know what PCR chimeras are and why we need to remove them?**
 
 ### assigning taxonomy
 Now this is one of the most crucial steps!!    
