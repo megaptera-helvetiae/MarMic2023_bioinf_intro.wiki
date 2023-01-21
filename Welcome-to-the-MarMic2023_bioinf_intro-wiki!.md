@@ -606,12 +606,12 @@ plot_bar(ps.top20, x="Type", fill="Family") + facet_wrap(~OmyR0M9MM, scales="fre
 ```
 - Why do you think we subsampled the dataset here?
 - At what taxonomic level are we plotting the composition?
-- Would it be possible to choose a different taxonomic level?
+- How would it be possible to choose a different taxonomic level?
 - Do you see differences in the plots depending on what SILVA reference we used for assigning taxonomy?
 - Do you see a difference in the microbial composition of host poop depending on host migratory genotype?
 <br/><br/><br/><br/>
 **Bettmümpfeli**    
-I am tired of the default R colors. I also think it does not look so great if somebody uses the default R colors for their plots in theses. If you want to find great color combinations, you can check out [Color Lisa](http://colorlisa.com/). You will then adjust your code accordingly. For example choosing your own colors:
+I am tired of the default R colors. I also think it does not look so great if somebody uses the default R colors for plots in their final theses. If you want to find great color combinations, you can check out [Color Lisa](http://colorlisa.com/). You will then adjust your code accordingly. For example choosing your own colors:
 ```
 p <- plot_ordination(ps.prop, ord.nmds.bray, color="OmyR0M9MM", title="Bray NMDS with prettier colors", )
 allGroupsColors<- c("tan1","deepskyblue", "tan3")
@@ -619,7 +619,7 @@ allGroupsColors<- c("tan1","deepskyblue", "tan3")
 p + scale_color_manual(values = allGroupsColors) + geom_point(size = 2)
 ```
 
-Or choosing colors chosen by famous Salvador Dalí:
+Or choosing colors chosen by famous Salvador Dalí from COlor Lisa:
 ```
 DaliColors <- c("#40798C","#BCA455","#805730")
 p + scale_color_manual(values = DaliColors) + geom_point(size = 4)
