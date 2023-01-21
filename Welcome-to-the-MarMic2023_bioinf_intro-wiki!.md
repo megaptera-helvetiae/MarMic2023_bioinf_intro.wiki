@@ -575,3 +575,4 @@ ps <- merge_phyloseq(ps, dna)
 taxa_names(ps) <- paste0("ASV", seq(ntaxa(ps)))
 ps
 ```
+![phyloseq](https://user-images.githubusercontent.com/38704725/213863407-7b62f9ea-0ebf-48df-9c8c-91ab66c479ee.jpg)
