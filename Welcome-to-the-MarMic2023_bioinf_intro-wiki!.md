@@ -483,7 +483,7 @@ Now we will write a sequence table with the output of the dada2 magic. Having a 
 seqtab_round1_filt <- makeSequenceTable(mergers_round1_filt)
 write.table(seqtab_round1_filt, file="~/MarMic_16S_reads/seqtab_SNF.txt")
 # Just as a backup, we are also saving the R working dataset:
-saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to where you want sequence table saved
+saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to where you want the sequence table saved
 ```
 ### removing chimeras
 ```
