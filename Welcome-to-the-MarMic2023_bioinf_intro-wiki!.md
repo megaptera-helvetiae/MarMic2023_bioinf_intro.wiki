@@ -575,10 +575,3 @@ ps <- merge_phyloseq(ps, dna)
 taxa_names(ps) <- paste0("ASV", seq(ntaxa(ps)))
 ps
 ```
->
-phyloseq-class experiment-level object
-otu_table()   OTU Table:         [ 1745 taxa and 25 samples ]
-sample_data() Sample Data:       [ 25 samples by 85 sample variables ]
-tax_table()   Taxonomy Table:    [ 1745 taxa by 6 taxonomic ranks ]
-refseq()      DNAStringSet:      [ 1745 reference sequences ]
->
