@@ -529,13 +529,13 @@ head(track1)
 write.table(track1, file="~/MarMic_16S_reads/read_stats.txt")
 ```
 
-### a bit of visualization
+### a bit of data visualization
 We need some more libraries in R for visualizations and plotting.
 ```
 library(phyloseq); packageVersion("phyloseq")
 library(ggplot2); packageVersion("ggplot2")
 ```
-You can find more information about these packages here:    
+You can find more information about these two packages here:    
 https://ggplot2.tidyverse.org/    
 https://joey711.github.io/phyloseq/    
 <br/>
