@@ -459,7 +459,7 @@ dev.off()
    
 Now we will dereplicate the reads and merge R1 and R2.    
 - dereplicating means that we remove sequences that are 100% identical. This will reduce the computational demand for downstream analyses.    
-- merging will produce single sequence variants (ASVs).
+- merging will combine forward and reverse reads and find sequence variants.
 
 ```
 mergers_round1_filt <- vector("list", length(sample.names_round1_filt))
