@@ -478,7 +478,7 @@ rm(derepF_round1_filt); rm(derepR_round1_filt)
 This last step was the actual magic of dada2.    
 SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)    
 <br/><br/>
-Now we will write a sequence table with the output of the dada2 magic. Having a table can be handy for running statistical tests or feeding this table as input into another analysis software.
+Now we will write a sequence table with the output of the dada2 magic. Having a table can be handy for running statistical tests or feeding this table as input into another analysis software. We are also saving it as a text file and as an R data file.
 ```
 seqtab_round1_filt <- makeSequenceTable(mergers_round1_filt)
 write.table(seqtab_round1_filt, file="~/MarMic_16S_reads/seqtab_SNF.txt")
