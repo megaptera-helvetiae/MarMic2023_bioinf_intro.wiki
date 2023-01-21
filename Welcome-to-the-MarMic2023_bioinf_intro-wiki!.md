@@ -496,11 +496,11 @@ Now this is one of the most crucial steps!!
 We will use a reference to assign taxonomy to our cleaned, non-chimeric sequences. I downloaded two different reference databases for you from the SILVA database. You can choose one randomly - but make sure that not all your classmates pick the same!!
 
 ```
-taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/refs/silva_nr_v132_train_set.fa", multithread=TRUE)
 ```
 OR
 ```
-taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set_lgew.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/refs/silva_nr_v132_train_set_lgew.fa", multithread=TRUE)
 ```
 
 Save it again.
@@ -541,19 +541,19 @@ https://joey711.github.io/phyloseq/
 <br/>
 Let's assume you took a break or closed R in the meantime.     
 You can always read in your data again from your backups that you saved with `saveRDS()`.    
-Don't worry if you have not managed to perform all the steps until here. You can also use my data from here on. You find it here: /bioinf/courses/marmic-bioinf-intro/week1/dada2/
+Don't worry if you have not managed to perform all the steps until here. You can also use my data from here on. You find it here: /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/
 <br/>
 Now open up R again and read in the data:
 ```
 library(phyloseq); packageVersion("phyloseq")
 library(ggplot2); packageVersion("ggplot2")
-taxa_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/dada2/taxa_SNF_lgew.rds")
-seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/dada2/seqtab_nochim_SNF_lgew.rds")
+taxa_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/taxa_SNF_lgew.rds")
+seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/seqtab_nochim_SNF_lgew.rds")
 ```
 Additionally, we will read in some METADATA 💯     
 Open a second Terminal Window and have a look at your metadata with `head` `less` or `cat`. 
 ```
-less /bioinf/courses/marmic-bioinf-intro/week1/dada2/MarMic_map.txt
+less /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/MarMic_map.txt
 ```
 Read in that metadata table too:
 ```
