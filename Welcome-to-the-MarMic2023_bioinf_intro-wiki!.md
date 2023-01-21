@@ -548,7 +548,7 @@ Now open up R again and read in the data:
 library(phyloseq); packageVersion("phyloseq")
 library(ggplot2); packageVersion("ggplot2")
 taxa_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/taxa_SNF_lgew.rds")
-seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/seqtab_nochim_SNF_lgew.rds")
+seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/seqtab_nochim_SNF.rds")
 ```
 Additionally, we will read in some METADATA 💯     
 Open a second Terminal Window and have a look at your metadata with `head` `less` or `cat`. 
