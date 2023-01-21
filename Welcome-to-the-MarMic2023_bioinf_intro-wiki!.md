@@ -528,3 +528,57 @@ head(track1)
 
 write.table(track1, file="~/MarMic_16S_reads/read_stats.txt")
 ```
+
+### a bit of visualization
+We need some more libraries in R for visualizations and plotting.
+```
+library(phyloseq); packageVersion("phyloseq")
+library(ggplot2); packageVersion("ggplot2")
+```
+You can find more information about these packages here:    
+https://ggplot2.tidyverse.org/    
+https://joey711.github.io/phyloseq/    
+<br/>
+Let's assume you took a break or closed R in the meantime.     
+You can always read in your data again from your backups that you saved with `saveRDS()`.    
+Don't worry if you have not managed to perform all the steps until here. You can also use my data from here on. You find it here: /bioinf/courses/marmic-bioinf-intro/week1/dada2/
+<br/>
+Now open up R again and read in the data:
+```
+library(phyloseq); packageVersion("phyloseq")
+library(ggplot2); packageVersion("ggplot2")
+taxa_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/dada2/taxa_SNF_lgew.rds")
+seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/dada2/seqtab_nochim_SNF_lgew.rds")
+```
+Additionally, we will read in some METADATA 💯     
+Open a second Terminal Window and have a look at your metadata with `head` `less` or `cat`. 
+```
+less /bioinf/courses/marmic-bioinf-intro/week1/dada2/MarMic_map.txt
+```
+Read in that metadata table too:
+```
+samdf_allclean <- read.delim("~/Desktop/MarMic_16S_reads/MarMic_map.txt", header=T)
+samdf_allclean <- as.data.frame(samdf_allclean)
+row.names(samdf_allclean) <- samdf_allclean$Subject
+```
+We now construct a phyloseq object directly from the dada2 outputs.
+```
+ps <- phyloseq(otu_table(seqtab.nochim_allclean, taxa_are_rows=FALSE), 
+               sample_data(samdf_allclean), 
+               tax_table(taxa_allclean))
+```
+It is more convenient to use short names for our ASVs (e.g. ASV21) rather than the full DNA sequence when working with some of the tables and visualizations from phyloseq, but we want to keep the full DNA sequences for other purposes like merging with other datasets or indexing into reference databases like [the Earth Microbiome Project](http://www.earthmicrobiome.org/). For that reason we’ll store the DNA sequences of our ASVs in the refseq slot of the phyloseq object, and then rename our taxa to a short string. That way, the short new taxa names will appear in tables and plots, and we can still recover the DNA sequences corresponding to each ASV as needed with `refseq(ps)`.
+```
+dna <- Biostrings::DNAStringSet(taxa_names(ps))
+names(dna) <- taxa_names(ps)
+ps <- merge_phyloseq(ps, dna)
+taxa_names(ps) <- paste0("ASV", seq(ntaxa(ps)))
+ps
+```
+>
+phyloseq-class experiment-level object
+otu_table()   OTU Table:         [ 1745 taxa and 25 samples ]
+sample_data() Sample Data:       [ 25 samples by 85 sample variables ]
+tax_table()   Taxonomy Table:    [ 1745 taxa by 6 taxonomic ranks ]
+refseq()      DNAStringSet:      [ 1745 reference sequences ]
+>
