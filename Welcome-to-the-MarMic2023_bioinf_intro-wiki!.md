@@ -428,8 +428,8 @@ Use the `?` to see what filterAndTrim does, and what the various options are her
 Now we need to learn the error rates of our data. From the dada2 documentation: "The DADA2 algorithm makes use of a parametric error model (err) and every amplicon dataset has a different set of error rates. The `learnErrors` method learns this error model from the data by alternating estimation of the error rates and inference of sample composition until they converge on a jointly consistent solution. As in many machine-learning problems, the algorithm must begin with an initial guess, for which the maximum possible error rates in this data are used (the error rates if only the most abundant sequence is correct and all the rest are errors)." This step takes a while without producing on-screen output, so don't worry if nothing happens for a good few minutes.
 
 ```
-filtpathF_round1_filt <- "~/Desktop/MarMic_16S_reads/fastq/pathF/calcul" # set the working directories
-filtpathR_round1_filt <- "~/Desktop/MarMic_16S_reads/fastq/pathR/calcul"
+filtpathF_round1_filt <- "~/MarMic_16S_reads/fastq/pathF/calcul" # set the working directories
+filtpathR_round1_filt <- "~/MarMic_16S_reads/fastq/pathR/calcul"
 filtFs_round1_filt <- list.files(filtpathF_round1_filt, pattern="fastq.gz", full.names = TRUE) # check if all files are there
 filtRs_round1_filt <- list.files(filtpathR_round1_filt, pattern="fastq.gz", full.names = TRUE)
 sample.names_round1_filt <- sapply(strsplit(basename(filtFs_round1_filt), "_"), `[`, 1) # Assumes filename = samplename_XXX.fastq.gz
@@ -487,7 +487,7 @@ saveRDS(seqtab_round1_filt, "~/MarMic_16S_reads/seqtab_SNF.rds") # CHANGE ME to 
 ```
 ### removing chimeras
 ```
-seqtab.chim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", multithread=TRUE)
+seqtab.nochim.SNF <- removeBimeraDenovo(seqtab_round1_filt, method="consensus", multithread=TRUE)
 ```
 **Do you know what chimeras are and why we need to remove them?**
 
@@ -496,13 +496,13 @@ Now this is one of the most crucial steps!!
 We will use a reference to assign taxonomy to our cleaned, non-chimeric sequences. I downloaded two different reference databases for you from the SILVA database. You can choose one randomly - but make sure that not all your classmates pick the same!!
 
 ```
-taxa_SNF <- assignTaxonomy(seqtab.chim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
 ```
 
 Save it again.
 
 ```
-saveRDS(seqtab.chim.SNF, "~/MarMic_16S_reads/seqtab_chim_SNF.rds")
+saveRDS(seqtab.nochim.SNF, "~/MarMic_16S_reads/seqtab_nochim_SNF.rds")
 saveRDS(taxa_SNF, "~/MarMic_16S_reads/taxa_SNF.rds")
 ```
 We can now make a table to show how many reads were filtered out at each step:
@@ -510,13 +510,14 @@ We can now make a table to show how many reads were filtered out at each step:
 ```
 # assign the filtered reads to a variable out1:
 out1 <- filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.path(filtpathF_round1, fastqFs_round1),
-                      rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, minLen = 100, trimLeft = 10, trimRight = 100,
-                      compress=TRUE, verbose=TRUE, multithread=TRUE)
+              rev=file.path(pathR_round1, fastqRs_round1), filt.rev=file.path(filtpathR_round1, fastqRs_round1), maxEE=c(2,5), maxN=0, minLen = 100,
+              compress=TRUE, verbose=TRUE, multithread=TRUE)
 
 # pull out the read numbers from each output file along the way:
-track1 <- cbind(out1, rowSums(seqtab_round1_filt), rowSums(seqtab.chim.SNF))
+track1 <- cbind(out1[,1], out1[,2], rowSums(seqtab_round1_filt), rowSums(seqtab.nochim.SNF))
 colnames(track1) <- c("input","filtered","tabled", "nonchim")
 rownames(track1) <- sample.names_round1_filt
+head(track1)
 
 # How does the summary table look like?
 head(track1)
