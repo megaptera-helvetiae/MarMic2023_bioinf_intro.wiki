@@ -496,11 +496,11 @@ Now this is one of the most crucial steps!!
 We will use a reference to assign taxonomy to our cleaned, non-chimeric sequences. I downloaded two different reference databases for you from the SILVA database. You can choose one randomly - but make sure that not all your classmates pick the same!!
 
 ```
-taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/refs/silva_nr_v132_train_set.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/refs/silva_nr_v132_train_set.fa", multithread=TRUE)
 ```
 OR
 ```
-taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/refs/silva_nr_v132_train_set_lgew.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/refs/silva_nr_v132_train_set_lgew.fa", multithread=TRUE)
 ```
 
 Save it again.
