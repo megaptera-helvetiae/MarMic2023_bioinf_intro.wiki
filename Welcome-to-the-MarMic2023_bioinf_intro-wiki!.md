@@ -576,3 +576,36 @@ taxa_names(ps) <- paste0("ASV", seq(ntaxa(ps)))
 ps
 ```
 ![phyloseq](https://user-images.githubusercontent.com/38704725/213863407-7b62f9ea-0ebf-48df-9c8c-91ab66c479ee.jpg)
+Let's start plotting!!    
+For example, we can plot some simple alpha diversities and compare different treatment groups.
+```
+plot_richness(ps, x="Type", measures=c("Shannon", "Simpson"), color="OmyR0M9MM")
+plot_richness(ps, x="fl", measures=c("Shannon", "Simpson"), color="OmyR0M9MM")
+```
+Do you see any patterns in this data?    
+What could "Type" and "fl" mean?
+<br/><br/>
+Next, we can look at beta diversities. We are creating an NMDS plot. As distances, we take Bray Curtis distances.
+```
+# Transform data to proportions as appropriate for Bray-Curtis distances
+ps.prop <- transform_sample_counts(ps, function(otu) otu/sum(otu))
+ord.nmds.bray <- ordinate(ps.prop, method="NMDS", distance="bray")
+
+plot_ordination(ps.prop, ord.nmds.bray, color="Type", title="Bray NMDS")
+```
+Check with `?` what other distances we could calculate `?plot_ordination`.    
+Hint: you will have to click through a few help windows.
+<br/><br/>
+Lastly, I would like you to show the bacterial composition in barplots.
+```
+# Barplot
+top20 <- names(sort(taxa_sums(ps), decreasing=TRUE))[1:20]
+ps.top20 <- transform_sample_counts(ps, function(OTU) OTU/sum(OTU))
+ps.top20 <- prune_taxa(top20, ps.top20)
+plot_bar(ps.top20, x="Type", fill="Family") + facet_wrap(~OmyR0M9MM, scales="free_x")
+```
+- Why do you think we subsampled the dataset here?
+- At what taxonomic level are we plotting the composition?
+- Would it be possible to choose a different taxonomic level?
+- Do you see differences in the plots depending on what SILVA reference we used for assigning taxonomy?
+- Do you see a difference in the microbial composition of host poop depending on host migratory genotype?
