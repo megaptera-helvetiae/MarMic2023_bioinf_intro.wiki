@@ -475,7 +475,7 @@ for(sam in sample.names_round1_filt) {
 }
 rm(derepF_round1_filt); rm(derepR_round1_filt)
 ```
-This last step is the actual magic of dada2.    
+This last step was the actual magic of dada2.    
 SPLITTING SEQUENCES INTO ASVs (Amplicon Sequence Variants)    
 <br/><br/>
 Now we will write a sequence table with the output of the dada2 magic. Having a table can be handy for running statistical tests or feeding this table as input into another analysis software.
@@ -496,7 +496,11 @@ Now this is one of the most crucial steps!!
 We will use a reference to assign taxonomy to our cleaned, non-chimeric sequences. I downloaded two different reference databases for you from the SILVA database. You can choose one randomly - but make sure that not all your classmates pick the same!!
 
 ```
-taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/silva_nr_v132_train_set.fa", multithread=TRUE)
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/refs/silva_nr_v132_train_set.fa", multithread=TRUE)
+```
+OR
+```
+taxa_SNF <- assignTaxonomy(seqtab.nochim.SNF, "/bioinf/courses/marmic-bioinf-intro/week1/dada2/refs/silva_nr_v132_train_set_lgew.fa", multithread=TRUE)
 ```
 
 Save it again.
