@@ -354,7 +354,7 @@ cp -r /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads ~/
 ### dada2 installation    
 Before you can start digging into the analysis, you have to set up your environment to be able to use some libraries in R.
 <br/>
-DADA2 is a software that is widely used for community analyses based on amplicon sequencing data. It takes you from raw data, through read cleaning, to taxonomic assignment. You can read more about it here: https://bioconductor.org/packages/devel/bioc/vignettes/dada2/inst/doc/dada2-intro.html
+DADA2 is a software/R library that is widely used for community analyses based on amplicon sequencing data. It takes you from raw data, through read cleaning, to taxonomic assignment. You can read more about it here: https://bioconductor.org/packages/devel/bioc/vignettes/dada2/inst/doc/dada2-intro.html
 <br/><br/>
 Activate your dada2 environment in your Mate Terminal in ThinLinc and start RStudio from the terminal.
 <br/><br/>
