@@ -545,8 +545,6 @@ Don't worry if you have not managed to perform all the steps until here. You can
 <br/>
 Now open up R again and read in the data:
 ```
-library(phyloseq); packageVersion("phyloseq")
-library(ggplot2); packageVersion("ggplot2")
 taxa_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/taxa_SNF_lgew.rds")
 seqtab.nochim_allclean <- readRDS("/bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/original/seqtab_nochim_SNF_lgew.rds")
 ```
@@ -557,7 +555,7 @@ less /bioinf/courses/marmic-bioinf-intro/week1/MarMic_16S_reads/MarMic_map.txt
 ```
 Read in that metadata table too:
 ```
-samdf_allclean <- read.delim("~/Desktop/MarMic_16S_reads/MarMic_map.txt", header=T)
+samdf_allclean <- read.delim("~/MarMic_16S_reads/MarMic_map.txt", header=T)
 samdf_allclean <- as.data.frame(samdf_allclean)
 row.names(samdf_allclean) <- samdf_allclean$Subject
 ```
