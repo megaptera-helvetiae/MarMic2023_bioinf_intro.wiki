@@ -441,9 +441,9 @@ names(filtRs_round1_filt) <- sample.names_round1_filt
 # Set a seed so that the simulation is reproducible!!
 set.seed(1111113)
 # Learn forward error rates
-errF_round1_filt <- learnErrors(filtFs_round1_filt, nread=1e6, multithread=TRUE)
+errF_round1_filt <- learnErrors(filtFs_round1_filt, nbases=1e6, multithread=TRUE)
 # Learn reverse error rates
-errR_round1_filt <- learnErrors(filtRs_round1_filt, nread=1e6, multithread=TRUE)
+errR_round1_filt <- learnErrors(filtRs_round1_filt, nbaserd=1e6, multithread=TRUE)
 # Sample inference and merger of paired-end reads
 
 # Plot the visual output and save it into your working directory:
