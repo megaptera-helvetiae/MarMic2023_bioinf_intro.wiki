@@ -436,14 +436,14 @@ sample.names_round1_filt <- sapply(strsplit(basename(filtFs_round1_filt), "_"), 
 sample.namesR_round1_filt <- sapply(strsplit(basename(filtRs_round1_filt), "_"), `[`, 1) # Assumes filename = samplename_XXX.fastq.gz
 if(!identical(sample.names_round1_filt, sample.namesR_round1_filt)) stop("Forward and reverse files do not match.") # make sure each sample is paired
 names(filtFs_round1_filt) <- sample.names_round1_filt
-names(filtRs_round1_filt) <- sample.names_round1_filt
+names(filtRs_round1_filt) <- sample.namesR_round1_filt
 
 # Set a seed so that the simulation is reproducible!!
 set.seed(1111113)
 # Learn forward error rates
 errF_round1_filt <- learnErrors(filtFs_round1_filt, nbases=1e6, multithread=TRUE)
 # Learn reverse error rates
-errR_round1_filt <- learnErrors(filtRs_round1_filt, nbaserd=1e6, multithread=TRUE)
+errR_round1_filt <- learnErrors(filtRs_round1_filt, nbases=1e6, multithread=TRUE)
 # Sample inference and merger of paired-end reads
 
 # Plot the visual output and save it into your working directory:
