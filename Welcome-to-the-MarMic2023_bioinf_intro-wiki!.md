@@ -521,7 +521,6 @@ out1 <- filterAndTrim(fwd=file.path(pathF_round1, fastqFs_round1), filt=file.pat
 track1 <- cbind(out1[,1], out1[,2], rowSums(seqtab_round1_filt), rowSums(seqtab.nochim.SNF))
 colnames(track1) <- c("input","filtered","tabled", "nonchim")
 rownames(track1) <- sample.names_round1_filt
-head(track1)
 
 # How does the summary table look like?
 head(track1)
